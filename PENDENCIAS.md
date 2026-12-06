@@ -36,8 +36,9 @@ Estado atual: site publicado em https://ivesaxb.github.io/recanto-do-tuiuiu/ com
 - [x] 🧑 Título da pousada e legendas revisados pelo Ives (2026-11-01): "Um recanto de paz no meio do Pantanal."
 
 ### Troféus
-- [ ] 🧑 Trocar os 5 exemplos por **troféus reais**: foto do pescador com o peixe, espécie, peso (kg), ano, nome ou apelido.
-- [ ] 🧑 **Autorização de imagem e nome** de cada pescador (LGPD). Sem ela, o site não mostra a foto.
+- [x] 🧑 6 troféus reais no lugar dos exemplos (2026-12-06): Pintado, Dourado, Pacu, Barbado, Piau, Piraputanga.
+- [ ] 🧑 Peso (kg), ano e nome ou apelido de cada troféu (hoje a legenda mostra só a espécie).
+- [x] 🧑 **Autorização de imagem** dos 6 pescadores confirmada pelo Ives (2026-12-06). Nome só com autorização também.
 - [ ] 🧑 Espécie e peso conferidos pelo tio.
 
 ### Pantanal para os pequenos (`#/pequenos`)

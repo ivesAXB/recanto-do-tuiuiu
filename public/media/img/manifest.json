@@ -2497,5 +2497,180 @@
         "kb": 19
       }
     ]
+  },
+  "peixe-assado": {
+    "width": 1217,
+    "height": 896,
+    "tema": "pousada",
+    "legenda": "",
+    "credito": "",
+    "original": {
+      "width": 1217,
+      "height": 896
+    },
+    "files": [
+      {
+        "file": "peixe-assado-640.webp",
+        "width": 640,
+        "height": 471,
+        "kb": 85
+      },
+      {
+        "file": "peixe-assado-1217.webp",
+        "width": 1217,
+        "height": 896,
+        "kb": 225
+      }
+    ]
+  },
+  "trofeu-barbado": {
+    "width": 960,
+    "height": 1280,
+    "tema": "trofeus",
+    "legenda": "",
+    "credito": "",
+    "original": {
+      "width": 960,
+      "height": 1280
+    },
+    "files": [
+      {
+        "file": "trofeu-barbado-640.webp",
+        "width": 640,
+        "height": 853,
+        "kb": 145
+      },
+      {
+        "file": "trofeu-barbado-960.webp",
+        "width": 960,
+        "height": 1280,
+        "kb": 291
+      }
+    ]
+  },
+  "trofeu-dourado": {
+    "width": 960,
+    "height": 1280,
+    "tema": "trofeus",
+    "legenda": "",
+    "credito": "",
+    "original": {
+      "width": 960,
+      "height": 1280
+    },
+    "files": [
+      {
+        "file": "trofeu-dourado-640.webp",
+        "width": 640,
+        "height": 853,
+        "kb": 117
+      },
+      {
+        "file": "trofeu-dourado-960.webp",
+        "width": 960,
+        "height": 1280,
+        "kb": 211
+      }
+    ]
+  },
+  "trofeu-pacu": {
+    "width": 960,
+    "height": 1280,
+    "tema": "trofeus",
+    "legenda": "",
+    "credito": "",
+    "original": {
+      "width": 960,
+      "height": 1280
+    },
+    "files": [
+      {
+        "file": "trofeu-pacu-640.webp",
+        "width": 640,
+        "height": 853,
+        "kb": 52
+      },
+      {
+        "file": "trofeu-pacu-960.webp",
+        "width": 960,
+        "height": 1280,
+        "kb": 93
+      }
+    ]
+  },
+  "trofeu-piau": {
+    "width": 960,
+    "height": 1280,
+    "tema": "trofeus",
+    "legenda": "",
+    "credito": "",
+    "original": {
+      "width": 960,
+      "height": 1280
+    },
+    "files": [
+      {
+        "file": "trofeu-piau-640.webp",
+        "width": 640,
+        "height": 853,
+        "kb": 46
+      },
+      {
+        "file": "trofeu-piau-960.webp",
+        "width": 960,
+        "height": 1280,
+        "kb": 82
+      }
+    ]
+  },
+  "trofeu-pintado": {
+    "width": 960,
+    "height": 1280,
+    "tema": "trofeus",
+    "legenda": "",
+    "credito": "",
+    "original": {
+      "width": 960,
+      "height": 1280
+    },
+    "files": [
+      {
+        "file": "trofeu-pintado-640.webp",
+        "width": 640,
+        "height": 853,
+        "kb": 93
+      },
+      {
+        "file": "trofeu-pintado-960.webp",
+        "width": 960,
+        "height": 1280,
+        "kb": 154
+      }
+    ]
+  },
+  "trofeu-piraputanga": {
+    "width": 729,
+    "height": 1280,
+    "tema": "trofeus",
+    "legenda": "",
+    "credito": "",
+    "original": {
+      "width": 729,
+      "height": 1280
+    },
+    "files": [
+      {
+        "file": "trofeu-piraputanga-640.webp",
+        "width": 640,
+        "height": 1124,
+        "kb": 49
+      },
+      {
+        "file": "trofeu-piraputanga-729.webp",
+        "width": 729,
+        "height": 1280,
+        "kb": 57
+      }
+    ]
   }
 }

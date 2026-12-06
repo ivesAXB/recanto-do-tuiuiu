@@ -42,9 +42,9 @@ export const pousadaItems: PousadaItem[] = [
     provisorio: true,
   },
   {
-    foto: null,
-    legenda: 'A varanda ao fim do dia.',
-    alt: 'Foto da varanda ao fim do dia',
-    provisorio: true,
+    foto: 'peixe-assado',
+    legenda: 'Peixe assado servido na pousada.',
+    alt: 'Peixe inteiro assado sobre papel-alumínio, com uma travessa de salada ao lado',
+    provisorio: false,
   },
 ]
