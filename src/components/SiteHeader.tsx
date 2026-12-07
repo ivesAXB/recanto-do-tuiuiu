@@ -114,6 +114,13 @@ function MobileMenu() {
             >
               Falar no WhatsApp
             </a>
+            <a
+              href="#/admin"
+              onClick={() => setOpen(false)}
+              className={`inline-flex min-h-11 items-center justify-center py-2 text-sm text-sand-300 underline-offset-4 hover:underline ${focusRing}`}
+            >
+              Login
+            </a>
           </div>
         </div>
       )}
@@ -124,20 +131,27 @@ function MobileMenu() {
 export default function SiteHeader() {
   return (
     <header className="flex items-center justify-between gap-4 px-6 py-6 md:px-16">
-      <a href="#" className={`font-display text-2xl font-semibold ${focusRing}`}>
+      <a href="#" className={`font-display text-2xl font-semibold whitespace-nowrap ${focusRing}`}>
         Recanto do Tuiuiú
       </a>
-      <nav aria-label="Principal" className="hidden gap-8 font-medium lg:flex">
+      <nav aria-label="Principal" className="hidden gap-6 font-medium lg:flex xl:gap-8">
         {NAV.map((item) => (
-          <a key={item.href} href={item.href} className={`transition hover:text-gold-400 ${focusRing}`}>
+          <a key={item.href} href={item.href} className={`whitespace-nowrap transition hover:text-gold-400 ${focusRing}`}>
             {item.label}
           </a>
         ))}
       </nav>
       <div className="flex items-center gap-3">
+        {/* Owner's way into the admin panel (#/admin asks for the login) */}
+        <a
+          href="#/admin"
+          className={`hidden px-2 py-3 text-sm font-medium whitespace-nowrap underline-offset-4 transition hover:underline sm:inline-flex ${focusRing}`}
+        >
+          Login
+        </a>
         <a
           href="#reservar"
-          className={`hidden rounded-full bg-tuiuiu-500 px-5 py-3 text-sm font-bold text-white transition hover:brightness-110 sm:inline-flex ${focusRing}`}
+          className={`hidden rounded-full bg-tuiuiu-500 px-5 py-3 text-sm font-bold whitespace-nowrap text-white transition hover:brightness-110 sm:inline-flex ${focusRing}`}
         >
           Pedir reserva
         </a>
