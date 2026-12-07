@@ -30,21 +30,23 @@ export const pousadaItems: PousadaItem[] = [
     provisorio: false,
   },
   {
-    foto: null,
-    legenda: 'Os quartos.',
-    alt: 'Foto do quarto: camas arrumadas e janela',
-    provisorio: true,
-  },
-  {
-    foto: null,
-    legenda: 'Café, almoço e janta inclusos na diária.',
-    alt: 'Foto de uma refeição servida na pousada',
-    provisorio: true,
+    // photo from 2020: the timestamp/GPS strip at the top was cropped off
+    foto: 'quarto',
+    legenda: 'Quarto com cama de casal e de solteiro.',
+    alt: 'Quarto com cama de casal, cama de solteiro, janela e ar-condicionado na parede',
+    provisorio: false,
   },
   {
     foto: 'peixe-assado',
-    legenda: 'Peixe assado servido na pousada.',
+    legenda: 'Café, almoço e janta inclusos na diária.',
     alt: 'Peixe inteiro assado sobre papel-alumínio, com uma travessa de salada ao lado',
+    provisorio: false,
+  },
+  {
+    // photo from 2020: the timestamp/GPS strip at the top was cropped off
+    foto: 'sala-de-estar',
+    legenda: 'Sala de estar com TV e cozinha integrada.',
+    alt: 'Sala ampla com sofás de madeira, TV na parede e balcão da cozinha ao fundo',
     provisorio: false,
   },
 ]

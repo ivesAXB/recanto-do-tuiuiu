@@ -2672,5 +2672,55 @@
         "kb": 57
       }
     ]
+  },
+  "quarto": {
+    "width": 1280,
+    "height": 842,
+    "tema": "pousada",
+    "legenda": "",
+    "credito": "",
+    "original": {
+      "width": 1280,
+      "height": 842
+    },
+    "files": [
+      {
+        "file": "quarto-640.webp",
+        "width": 640,
+        "height": 421,
+        "kb": 15
+      },
+      {
+        "file": "quarto-1280.webp",
+        "width": 1280,
+        "height": 842,
+        "kb": 38
+      }
+    ]
+  },
+  "sala-de-estar": {
+    "width": 1280,
+    "height": 842,
+    "tema": "pousada",
+    "legenda": "",
+    "credito": "",
+    "original": {
+      "width": 1280,
+      "height": 842
+    },
+    "files": [
+      {
+        "file": "sala-de-estar-640.webp",
+        "width": 640,
+        "height": 421,
+        "kb": 23
+      },
+      {
+        "file": "sala-de-estar-1280.webp",
+        "width": 1280,
+        "height": 842,
+        "kb": 54
+      }
+    ]
   }
 }

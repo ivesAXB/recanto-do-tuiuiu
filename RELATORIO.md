@@ -31,7 +31,7 @@ O que o Ives precisa fazer para o projeto continuar estável depois do lançamen
 ## Troféus reais e peixe assado (2026-12-06)
 
 - **Troféus:** os 5 exemplos deram lugar a 6 fotos reais enviadas pelo tio (Pintado, Dourado, Pacu, Barbado, Piau, Piraputanga). O Ives confirmou a autorização de imagem de todos que aparecem (`autorizado: true`). A legenda mostra só a espécie: peso, ano e nome esperam o tio.
-- **Peixe assado:** entrou no card da varanda, na galeria "A pousada".
+- **Galeria "A pousada" completa:** quarto, peixe assado (legenda "Café, almoço e janta inclusos na diária.") e sala de estar na segunda fileira; nenhum card ilustrativo restante. As fotos do quarto e da sala (jan/2020) tinham data, hora e GPS no topo: a faixa foi cortada (`originais/fotos/pousada/quarto.jpg` e `sala-de-estar.jpg`).
 - **Fotos:** originais em `originais/fotos/trofeus` e `originais/fotos/pousada` (fora do Git); WebP em `public/media/img`. Vieram com 960 px de largura (WhatsApp): servem para os cards, não para tela cheia.
 
 ## Lua no fundo da seção "A pousada" (2026-11-01)
