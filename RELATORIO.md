@@ -28,6 +28,12 @@ O que o Ives precisa fazer para o projeto continuar estável depois do lançamen
 
 ---
 
+## Passeio a cavalo sumido dos Pacotes (2026-12-06)
+
+- **Causa:** a seção Pacotes tratava todo item "sob cotação" como o Pacote fechado: escondia todos dos cards e mostrava só o primeiro na faixa larga. O Passeio a cavalo, cadastrado pelo tio sem preço (sob cotação), ficava de fora. O banco estava certo (ativo e visível).
+- **Correção:** a faixa larga agora é só a do `pacote-fechado` (pelo slug); qualquer outra experiência vira card, com "Sob cotação" quando não tem preço. `src/sections/Packages.tsx`.
+- **Domínio:** o DNS de `recantodotuiuiu.com.br` já aponta para o GitHub Pages; quem segura o domínio é o repositório antigo `ivesAXB/recantodotuiuiu` (arquivo CNAME). A troca é só nas configurações do GitHub (ver item 7 da P6).
+
 ## Troféus reais e peixe assado (2026-12-06)
 
 - **Troféus:** os 5 exemplos deram lugar a 6 fotos reais enviadas pelo tio (Pintado, Dourado, Pacu, Barbado, Piau, Piraputanga). O Ives confirmou a autorização de imagem de todos que aparecem (`autorizado: true`). A legenda mostra só a espécie: peso, ano e nome esperam o tio.

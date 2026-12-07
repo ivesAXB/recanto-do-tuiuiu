@@ -23,6 +23,9 @@ type PackagesData = {
   depositPercent: number
 }
 
+// Seeded in the first migration; shown as a banner instead of a card
+const PACKAGE_SLUG = 'pacote-fechado'
+
 const UNIT_LABEL: Record<Unit, string> = {
   por_pessoa_dia: 'por pessoa/dia',
   por_barco_dia: 'por barco/dia',
@@ -105,8 +108,10 @@ export default function Packages() {
     return () => ctx.revert()
   }, [data])
 
-  const addOns = data?.experiences.filter((e) => e.unit !== 'sob_cotacao') ?? []
-  const quote = data?.experiences.find((e) => e.unit === 'sob_cotacao')
+  // The closed package gets the wide "quote everything" banner; every other experience is a card,
+  // including ones the owner adds later without a price ("Sob cotação")
+  const addOns = data?.experiences.filter((e) => e.slug !== PACKAGE_SLUG) ?? []
+  const quote = data?.experiences.find((e) => e.slug === PACKAGE_SLUG)
 
   return (
     <section ref={root} id="pacotes" className="mx-auto max-w-6xl px-6 py-24 md:px-16">
@@ -143,7 +148,14 @@ export default function Packages() {
                 tag="EXCLUSIVO HÓSPEDES"
                 title={e.name}
                 priceText={e.price_cents ? `+ ${price(e.price_cents)}` : 'Sob cotação'}
-                unitText={e.max_people ? `${UNIT_LABEL[e.unit]} (até ${e.max_people} pessoas)` : UNIT_LABEL[e.unit]}
+                unitText={
+                  // "Sob cotação" is already the price: no unit repeated next to it
+                  e.unit === 'sob_cotacao'
+                    ? ''
+                    : e.max_people
+                      ? `${UNIT_LABEL[e.unit]} (até ${e.max_people} pessoas)`
+                      : UNIT_LABEL[e.unit]
+                }
                 text={e.description ?? ''}
               />
             ))}
